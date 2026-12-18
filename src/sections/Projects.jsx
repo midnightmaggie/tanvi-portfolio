@@ -4,7 +4,7 @@ const projects = [
     year: '2026',
     desc: 'Responsive portfolio with a 3D hero section to showcase my projects and skills.',
     tags: ['React.js', 'Vite', 'JavaScript', 'CSS'],
-    link: 'https://github.com/midnightmaggie/personal-portfolio',
+    link: 'https://github.com/midnightmaggie/tanvi-portfolio',
   },
   {
     title: 'YOLO Tours & Travels',
@@ -18,32 +18,32 @@ const projects = [
     year: '2025',
     desc: 'Web platform for advertising and campaign management with responsive, well-organized interfaces.',
     tags: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'API'],
-    link: 'https://679e1c4a563cdaa25682cd34--fascinating-mandazi-53dc55.netlify.app/login.html',
+    link: 'https://fascinating-mandazi-53dc55.netlify.app/login.html',
   },
   {
     title: 'Password Strength Analyzer',
-    year: '2026', // EDIT
+    year: '2026',
     desc: 'Checks password strength, flags weak passwords and generates secure ones.',
     tags: ['HTML', 'CSS', 'JavaScript'],
     link: 'https://github.com/midnightmaggie/Password-strength-analyzer',
   },
   {
     title: 'Vulnerability Scanner',
-    year: '2026', // EDIT
+    year: '2026',
     desc: 'Scans targets with Nmap to find open ports and exposed services.',
     tags: ['Python', 'Nmap', 'Python-Nmap'],
     link: 'https://github.com/midnightmaggie/Vulnerability-Scanner-',
   },
   {
     title: 'College Management App',
-    year: '2025', // EDIT
+    year: '2025',
     desc: 'Mobile app for managing college activities, with Gemini API integration.',
     tags: ['Flutter', 'Dart', 'Firebase', 'Gemini API'],
     link: '', // no link yet
   },
   {
     title: 'MindMaze Quiz App',
-    year: '2025', // EDIT
+    year: '2025',
     desc: 'Android quiz app with multiple-choice questions and score tracking.',
     tags: ['Java', 'Android Studio'],
     link: '', // no link yet
