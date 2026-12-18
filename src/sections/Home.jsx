@@ -1,10 +1,11 @@
-
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const Scene3D = lazy(() => import('../components/Scene3D'))
 
 const CHARS = '!<>-_\\/[]{}=+*^?#01'
+
+const RESUME_FILE = 'tanvic_resume.pdf'
 
 const roles = [
   'Engineering Student',
@@ -142,7 +143,11 @@ export default function Home({ ready }) {
             View my work ↗
           </a>
 
-          <a href="/resume.pdf" download className="btn btn-ghost">
+          <a
+            href={`/${RESUME_FILE}`}
+            download={RESUME_FILE}
+            className="btn btn-ghost"
+          >
             Resume ↓
           </a>
         </div>
